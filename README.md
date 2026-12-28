@@ -2,12 +2,16 @@
 
 NLP project using TF-IDF + Multinomial Naive Bayes to classify messages as ham or spam.
 
-## Run
+## How to Run (Terminal)
 
 pip install -r requirements.txt
 python train.py
 python predict.py
 
-## Data
+## Run as a Web App (Streamlit)
 
-`data/spam.csv` with columns `label,text` (ham/spam).
+After training (so `models/` exists):
+
+streamlit run app.py
+
+Then open the URL shown in your terminal (usually http://localhost:8501).
